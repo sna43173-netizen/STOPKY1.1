@@ -1,0 +1,238 @@
+ASxxxx Linker V03.00/V05.40 + sdld,  page 1.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+     00000000  .__.ABS.                           stm8s_clk
+     00000000  l_CABS                          
+     00000000  l_DABS                          
+     00000000  l_DATA                          
+     00000000  l__CODE                         
+     00000000  s_CABS                          
+     00000000  s_DABS                          
+     00000000  s__CODE                         
+     00000001  l_SSEG                          
+     00000001  s_DATA                          
+     00000001  s_INITIALIZED                   
+     00000003  l_GSFINAL                       
+     00000004  l_INITIALIZED                   
+     00000004  l_INITIALIZER                   
+     00000023  l_GSINIT                        
+     0000003F  l_CONST                         
+     0000006F  l_HOME                          
+     00000EF2  l_CODE                          
+     00008000  s_HOME                          
+     0000806F  s_GSINIT                        
+     00008092  s_GSFINAL                       
+     00008095  s_CONST                         
+     000080D4  s_INITIALIZER                   
+     000080D8  s_CODE                          
+     00008FCA  s_SSEG                          
+
+ASxxxx Linker V03.00/V05.40 + sdld,  page 2.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+INITIALIZED                         00000001    00000004 =           4. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+     00000001  _miliseconds                       milis
+
+ASxxxx Linker V03.00/V05.40 + sdld,  page 3.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+HOME                                00008000    0000006F =         111. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+ASxxxx Linker V03.00/V05.40 + sdld,  page 4.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT                              0000806F    00000023 =          35. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+ASxxxx Linker V03.00/V05.40 + sdld,  page 5.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSFINAL                             00008092    00000003 =           3. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+ASxxxx Linker V03.00/V05.40 + sdld,  page 6.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CONST                               00008095    0000003F =          63. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+     000080C8  _HSIDivFactor                      stm8s_clk
+     000080CC  _CLKPrescTable                     stm8s_clk
+
+ASxxxx Linker V03.00/V05.40 + sdld,  page 7.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+INITIALIZER                         000080D4    00000004 =           4. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+ASxxxx Linker V03.00/V05.40 + sdld,  page 8.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CODE                                000080D8    00000EF2 =        3826. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+     0000811A  _delay_us                          delay
+     00008157  _delay_ms                          delay
+     0000819F  _init                              main
+     000081C8  _main                              main
+     000082B3  _milis                             milis
+     000082D3  _init_milis                        milis
+     000082F4  _TRAP_IRQHandler                   stm8s_it
+     000082F5  _TLI_IRQHandler                    stm8s_it
+     000082F6  _AWU_IRQHandler                    stm8s_it
+     000082F7  _CLK_IRQHandler                    stm8s_it
+     000082F8  _EXTI_PORTA_IRQHandler             stm8s_it
+     000082F9  _EXTI_PORTB_IRQHandler             stm8s_it
+     000082FA  _EXTI_PORTC_IRQHandler             stm8s_it
+     000082FB  _EXTI_PORTD_IRQHandler             stm8s_it
+     000082FC  _EXTI_PORTE_IRQHandler             stm8s_it
+     000082FD  _CAN_RX_IRQHandler                 stm8s_it
+     000082FE  _CAN_TX_IRQHandler                 stm8s_it
+     000082FF  _SPI_IRQHandler                    stm8s_it
+     00008300  _TIM1_UPD_OVF_TRG_BRK_IRQHandler   stm8s_it
+     00008301  _TIM1_CAP_COM_IRQHandler           stm8s_it
+     00008302  _TIM2_UPD_OVF_BRK_IRQHandler       stm8s_it
+     00008303  _TIM2_CAP_COM_IRQHandler           stm8s_it
+     00008304  _TIM3_UPD_OVF_BRK_IRQHandler       stm8s_it
+     00008305  _TIM3_CAP_COM_IRQHandler           stm8s_it
+     00008306  _UART1_TX_IRQHandler               stm8s_it
+     00008307  _UART1_RX_IRQHandler               stm8s_it
+     00008308  _I2C_IRQHandler                    stm8s_it
+     00008309  _UART3_TX_IRQHandler               stm8s_it
+     0000830A  _UART3_RX_IRQHandler               stm8s_it
+     0000830B  _ADC2_IRQHandler                   stm8s_it
+     0000830C  _TIM4_UPD_OVF_IRQHandler           stm8s_it
+     00008326  _EEPROM_EEC_IRQHandler             stm8s_it
+     00008327  _init_uart1                        uart1
+     0000834D  _putchar                           uart1
+     00008362  _getchar                           uart1
+     00008374  _GPIO_Init                         stm8s_gpio_GPIO_Init
+     000083FE  _UART1_GetFlagStatus               stm8s_uart1_UART1_GetFlagSta
+     0000845C  _TIM4_ITConfig                     stm8s_tim4_TIM4_ITConfig
+     0000847E  _UART1_ITConfig                    stm8s_uart1_UART1_ITConfig
+     0000851E  _UART1_ReceiveData8                stm8s_uart1_UART1_ReceiveDat
+     00008522  _GPIO_ReadInputPin                 stm8s_gpio_GPIO_ReadInputPin
+     0000852F  __divulong                         _divulong
+     00008588  _UART1_SendData8                   stm8s_uart1_UART1_SendData8
+     0000858C  _UART1_DeInit                      stm8s_uart1_UART1_DeInit
+     000085B7  _GPIO_WriteLow                     stm8s_gpio_GPIO_WriteLow
+     000085C3  _puts                              puts
+     000085DF  ___sdcc_external_startup           _startup
+     000085E1  _TIM4_Cmd                          stm8s_tim4_TIM4_Cmd
+     00008602  _vprintf                           vprintf
+     00008615  _printf                            vprintf
+ASxxxx Linker V03.00/V05.40 + sdld,  page 9.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CODE                                000080D8    00000EF2 =        3826. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+     00008626  _CLK_HSIPrescalerConfig            stm8s_clk_CLK_HSIPrescalerCo
+     0000863B  _ITC_SetSoftwarePriority           stm8s_itc_ITC_SetSoftwarePri
+     00008728  _GPIO_WriteHigh                    stm8s_gpio_GPIO_WriteHigh
+     00008731  _TIM4_TimeBaseInit                 stm8s_tim4_TIM4_TimeBaseInit
+     0000873D  __mullong                          
+     000087B9  _TIM4_ClearFlag                    stm8s_tim4_TIM4_ClearFlag
+     000087BE  _UART1_Cmd                         stm8s_uart1_UART1_Cmd
+     000087DA  _UART1_Init                        stm8s_uart1_UART1_Init
+     000089EB  __print_format                     printf_large
+     00008F64  _CLK_GetClockFreq                  stm8s_clk_CLK_GetClockFreq
+     00008FBC  _strlen                            _strlen
+
+ASxxxx Linker V03.00/V05.40 + sdld,  page 10.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+SSEG                                00008FCA    00000001 =           1. bytes (REL,CON)
+
+      Value  Global                              Global Defined In Module
+      -----  --------------------------------   ------------------------
+ASxxxx Linker V03.00/V05.40 + sdld,  page 11.
+
+Files Linked                              [ module(s) ]
+
+build-STM8S208/delay.rel                  [ delay ]
+build-STM8S208/main.rel                   [ main ]
+build-STM8S208/milis.rel                  [ milis ]
+build-STM8S208/stm8s_it.rel               [ stm8s_it ]
+build-STM8S208/uart1.rel                  [ uart1 ]
+
+
+Libraries Linked                          [ object file ]
+
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_gpio_GPIO_Init.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_GetFlagStatus. ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_tim4_TIM4_ITConfig.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_ITConfig.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_ReceiveData8.r ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_gpio_GPIO_ReadInputPin.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ _divulong.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_SendData8.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_DeInit.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_gpio_GPIO_WriteLow.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ puts.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ _startup.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_tim4_TIM4_Cmd.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ vprintf.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_clk_CLK_HSIPrescalerConfig ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_itc_ITC_SetSoftwarePriorit ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_gpio_GPIO_WriteHigh.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_tim4_TIM4_TimeBaseInit.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ _mullong.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_tim4_TIM4_ClearFlag.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_Cmd.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_uart1_UART1_Init.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ printf_large.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_clk_CLK_GetClockFreq.rel ]
+/usr/local/stow/sdcc-4.4.0/bin/../share/sdcc/lib/stm8/stm8.lib
+                                          [ _strlen.rel ]
+../SPLSPL/spl-STM8S208.ihx.lib            [ stm8s_clk.rel ]
+
+ASxxxx Linker V03.00/V05.40 + sdld,  page 12.
+
+User Base Address Definitions
+
+HOME = 0x8000
+DATA = 0x0001
+
+
